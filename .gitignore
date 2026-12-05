@@ -1,0 +1,5 @@
+data/
+site/
+*.csv
+__pycache__/
+.DS_Store
