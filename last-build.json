@@ -1,0 +1,23 @@
+{
+ "built": "2026-12-05T16:14:59Z",
+ "registrants": 768823,
+ "branches": 1042558,
+ "left_out": {
+  "citizen ID (natural person)": 156796,
+  "person / couple / estate / non-juristic partnership": 5156,
+  "not a 13-digit tax ID": 239,
+  "no name": 2
+ },
+ "files": [
+  {
+   "file": "VAT_TaxpayerAddress_01.csv",
+   "rows": 390124,
+   "modified": "2026-11-13"
+  },
+  {
+   "file": "VAT_TaxpayerAddress_02.csv",
+   "rows": 814627,
+   "modified": "2026-11-13"
+  }
+ ]
+}
